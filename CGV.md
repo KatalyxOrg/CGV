@@ -240,4 +240,4 @@ En cas de contradiction entre le devis et les CGV, la disposition du devis prime
 
 ---
 
-_KATALYX SAS — 67 Cours Mirabeau, 13100 Aix-en-Provence — SIRET 941 614 927 00027 — Version du 20 mars 2026_
+_KATALYX SAS — 67 Cours Mirabeau, 13100 Aix-en-Provence — SIRET 941 614 927 00027 — Version 2026.031 du 20 mars 2026_
